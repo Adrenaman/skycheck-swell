@@ -1,5 +1,5 @@
 {
- "started": "2026-12-15T07:35+00:00",
+ "started": "2026-12-16T04:44+00:00",
  "parts": {
   "swell": {
    "ok": true,
@@ -9,20 +9,20 @@
   "gusts": {
    "ok": true,
    "tiles": 35,
-   "resolution": "0p25",
+   "resolution": "0p1",
    "cape": true,
    "run": [
     "20261215",
-    0
+    12
    ]
   },
   "rainmap": {
    "ok": true,
-   "resolution": "0p25",
+   "resolution": "0p1",
    "frames": 24,
    "grid": [
-    41,
-    58
+    104,
+    146
    ]
   },
   "aifs": {
@@ -37,7 +37,7 @@
    "steps": 28,
    "run": [
     "20261215",
-    0
+    12
    ]
   },
   "gfs": {
@@ -45,10 +45,10 @@
    "tiles": 35,
    "cape": true,
    "run": [
-    "20261215",
+    "20261216",
     0
    ]
   }
  },
- "finished": "2026-12-15T08:28+00:00"
+ "finished": "2026-12-16T04:55+00:00"
 }
